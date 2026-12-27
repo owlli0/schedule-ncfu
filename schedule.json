@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 06:52:20",
+  "updated_at": "2026-12-27 06:44:13",
   "group_id": 19931,
   "weeks": {
     "2026-09-07": {
@@ -10805,7 +10805,7 @@
                   "Name": "ИНС-б-о-26-2"
                 }
               ],
-              "Current": true,
+              "Current": false,
               "LessonName": "пара"
             }
           ]
